@@ -1,0 +1,11 @@
+name = "neighbors"
+defaultTargets = ["Neighbors"]
+
+[[require]]
+name = "erdos_unit_distance_conjecture_false"
+git = "https://github.com/plby/Erdos90.git"
+rev = "2062b0e6c9770c81e397bfe41148e90b92ca0567"
+subDir = "src/submission"
+
+[[lean_lib]]
+name = "Neighbors"
